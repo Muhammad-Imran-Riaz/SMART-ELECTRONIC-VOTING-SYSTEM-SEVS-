@@ -269,9 +269,6 @@ It is not certified or intended for conducting real public elections. A
 real election system requires substantially stronger security, privacy,
 auditability, accessibility, and regulatory controls.
 
-## Contributors
-
-Add project contributors and their roles here.
 
 ------------------------------------------------------------------------
 
