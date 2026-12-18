@@ -1,0 +1,4 @@
+PartyID|PartyName|Abbreviation|Symbol
+1|PAKISTAN MUSLIM LEAGUE NOOON|PMLN|LOIN
+2|pti|pti|bat
+3|jui|jui|khota

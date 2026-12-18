@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Project5/Project5.vcxproj" Id="c190cb40-3133-44ef-ab86-e2bfcf9c05f9" />
+  <Project Path="SEVS_Backend/SEVS_Backend.vcxproj" Id="5b5ecf09-115b-48bc-aa62-00c73b4b3b1c" />
+  <Project Path="SEVS_GUI/SEVS_GUI.vcxproj" Id="72a06980-783a-40c4-b0ca-708bdcb29d7e" />
+</Solution>

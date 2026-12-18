@@ -1,0 +1,4 @@
+CandidateID|Name|Age|PartyID
+1|HAKLA|56|1
+2|qadra|56|2
+3|khoti|87|3
